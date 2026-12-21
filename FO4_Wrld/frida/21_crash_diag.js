@@ -30,7 +30,7 @@
 'use strict';
 
 // ---------------------------------------------------------------- log file
-const LOG_DIR  = 'C:\\Users\\filip\\Desktop\\FalloutWorld';
+const LOG_DIR  = 'C:\\FalloutWorld';  // set to the folder that holds your FO4 client(s)
 const LOG_PATH = `${LOG_DIR}\\frida_crash.${Process.id}.log`;
 
 let _fd = null;

@@ -38,7 +38,7 @@ Ship **one logical campaign** for co-op — not two friends soloing with ghosts.
 |------|--------|
 | Target build | **1.10.163 only** (`EXPECTED` in `fw_native/src/version.h`) |
 | Game dir | `C:\Games\Steam\steamapps\common\Fallout 4` |
-| Repo | `C:\Users\you\Projects\fallout4multiplayer\FO4_Wrld` |
+| Repo | `<your-clone>\fallout4multiplayer\FO4_Wrld` |
 | Analysis binary | `Fallout4.exe.unpacked.exe` (Steamless) |
 | Mode | Prefer `FW_MINIMAL` until a feature needs full hook set |
 | Server | `net/server/main.py` UDP **:31337** — start **before** FO4 (HELLO only at boot) |

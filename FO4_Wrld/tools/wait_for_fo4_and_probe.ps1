@@ -1,7 +1,7 @@
 ﻿# wait_for_fo4_and_probe.ps1 — run while FO4 is at main menu
 $ErrorActionPreference = "Continue"
 $fo4 = "C:\Games\Steam\steamapps\common\Fallout 4"
-$py = "C:\Users\you\Projects\fallout4multiplayer\FO4_Wrld\.venv\Scripts\python.exe"
+$py = Join-Path $PSScriptRoot "..\.venv\Scripts\python.exe"
 Write-Host "Waiting for Fallout4.exe ..."
 for ($i=0; $i -lt 120; $i++) {
   $p = Get-Process Fallout4 -ErrorAction SilentlyContinue | Select-Object -First 1

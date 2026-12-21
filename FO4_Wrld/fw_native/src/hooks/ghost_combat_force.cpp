@@ -9,7 +9,7 @@
 //   [combat-force] alive-counter fire #9000 controller=...  (boosts=0 so far)
 //   [combat-force] cell-loaded fire #9 actor=...  (overrides=0 so far)
 //   ZERO `OVERRIDE → 1`, ZERO `alive-boost`, ZERO `cell-loaded OVERRIDE`.
-//   Same on Client B (`C:\Users\filip\Desktop\FalloutWorld\FO4_b\fw_native.log`).
+//   Same on Client B (`<game-dir>\FO4_b\fw_native.log`).
 //
 // WHY each predicate never matches:
 //

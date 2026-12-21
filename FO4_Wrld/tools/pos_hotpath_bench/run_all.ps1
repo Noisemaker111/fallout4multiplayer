@@ -24,7 +24,7 @@ function Run-One($name, $scriptBlock) {
 "Workload: 4 peers, decode POS(36B) + validate + encode bcast to 3 peers" | Add-Content $ResultFile
 
 # --- Python ---
-$py = "C:\Users\you\Projects\fallout4multiplayer\FO4_Wrld\.venv\Scripts\python.exe"
+$py = Join-Path $PSScriptRoot "..\..\.venv\Scripts\python.exe"
 if (-not (Test-Path $py)) { $py = "python" }
 Run-One "python" { & $py (Join-Path $Root "python\bench.py") $Iters }
 

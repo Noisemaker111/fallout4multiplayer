@@ -59,7 +59,7 @@ foreach ($id in $found.Keys) {
 # steam_api only exports SteamAPI_* — 1.10.163 exe dies at entry with
 # "SteamUser could not be located". FO4 Downgrader ships an xdelta3
 # patch; apply it if present and current DLL lacks SteamUser.
-$py = "C:\Users\you\Projects\fallout4multiplayer\FO4_Wrld\.venv\Scripts\python.exe"
+$py = Join-Path $PSScriptRoot "..\.venv\Scripts\python.exe"
 $api = Join-Path $fo4 "steam_api64.dll"
 $apiBak = Join-Path $fo4 "steam_api64_downgradeBackup.dll"
 $apiPatch = Join-Path $fo4 "patch_steam_api_diff.vcdiff"

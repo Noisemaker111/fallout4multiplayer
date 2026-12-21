@@ -89,7 +89,7 @@ cd fw_launcher
 ## 0. Preflight (dev / advanced)
 
 ```powershell
-cd C:\Users\you\Projects\fallout4multiplayer\FO4_Wrld
+cd <your-clone>\fallout4multiplayer\FO4_Wrld
 powershell -File tools\mp_preflight.ps1
 ```
 

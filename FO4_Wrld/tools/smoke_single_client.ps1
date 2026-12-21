@@ -1,7 +1,7 @@
 ﻿# tools/smoke_single_client.ps1 — single-client FO4 smoke for FO4_Wrld
 param(
   [string]$GameDir = "C:\Games\Steam\steamapps\common\Fallout 4",
-  [string]$Repo = "C:\Users\you\Projects\fallout4multiplayer\FO4_Wrld",
+  [string]$Repo = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path,
   [int]$WaitSec = 90
 )
 $ErrorActionPreference = "Continue"
