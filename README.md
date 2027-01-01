@@ -1,5 +1,7 @@
 # FalloutWorld
 
+**This is a port of [ThePie88's FO4_Wrld](https://github.com/ThePie88/FO4_Wrld) from Fallout 4 1.11.191 to classic 1.10.163.** The multiplayer mod is ThePie88's work and keeps its license ([FO4_Wrld/LICENSE](FO4_Wrld/LICENSE)).
+
 Unofficial **Fallout 4 multiplayer** — walk around together, see each other move and animate, share the world.
 
 > Early / buggy. Back up your saves.  
